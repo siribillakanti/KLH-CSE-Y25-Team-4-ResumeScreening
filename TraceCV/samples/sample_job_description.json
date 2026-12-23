@@ -1,0 +1,19 @@
+{
+  "_notice": "FICTIONAL SAMPLE DATA — For academic demonstration and automated testing only.",
+  "job_title": "Junior Machine Learning Engineer",
+  "job_description": "We are seeking a Junior Machine Learning Engineer to build and evaluate supervised NLP and tabular prediction pipelines. The engineer will clean datasets, train scikit-learn and PyTorch models, expose inference endpoints with FastAPI, write automated tests, and collaborate with product analysts to interpret model metrics. Experience with Docker containers, SQL analytics, and CI/CD workflows is helpful.",
+  "required_skills": [
+    "Python",
+    "scikit-learn",
+    "PyTorch",
+    "FastAPI",
+    "SQL",
+    "Git"
+  ],
+  "preferred_skills": [
+    "Docker",
+    "MLflow",
+    "Kubernetes",
+    "Unit Testing (pytest)"
+  ]
+}

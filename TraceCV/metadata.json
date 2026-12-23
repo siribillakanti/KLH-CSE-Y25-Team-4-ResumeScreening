@@ -1,0 +1,5 @@
+{
+  "name": "TraceCV",
+  "description": "Evidence-based Resume Intelligence. Academic project: Resume Screening using Few-Shot Prompting and Pydantic Validation.",
+  "requestFramePermissions": []
+}

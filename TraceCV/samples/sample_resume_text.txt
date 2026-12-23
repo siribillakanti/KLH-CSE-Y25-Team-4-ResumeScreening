@@ -1,0 +1,28 @@
+Ananya Deshmukh (FICTIONAL SAMPLE CANDIDATE)
+Email: ananya.deshmukh@example.edu | Phone: +1 (555) 014-8821 | Location: Austin, TX
+LinkedIn: linkedin.com/in/ananya-deshmukh-sample | GitHub: github.com/ananya-ml-sample
+
+SUMMARY
+Final-year Computer Science undergraduate focused on applied NLP, model evaluation pipelines, and Python backend services.
+
+EDUCATION
+State University of Texas — B.S. in Computer Science (Machine Learning & Data Systems), 2026
+GPA: 3.82/4.00 | Coursework: Statistical Learning, Database Systems, Distributed Computing
+
+EXPERIENCE
+Machine Learning Research Intern | Civic Data Lab | May 2025 – Aug 2025
+- Prepared structured text datasets and trained scikit-learn classification pipelines achieving macro-F1 of 0.84.
+- Wrapped inference in a FastAPI REST endpoint and built automated pytest checks for schema validation.
+
+Undergraduate Teaching Assistant | Department of Computer Science | Sep 2024 – May 2025
+- Led weekly lab sessions covering Python data analysis, SQL joins, and Git pull-request reviews for 65 students.
+
+PROJECTS
+ClauseCheck — Contract Clause Classifier
+- Implemented a PyTorch multi-label classifier and packaged the FastAPI serving layer using Docker Compose.
+- Technologies: Python, PyTorch, FastAPI, Docker, pytest
+
+Campus Energy Demand Forecast
+- Extracted 18 months of hourly telemetry via SQL and benchmarked RandomForest and Ridge models in scikit-learn.
+- Cleaned and aggregated tabular datasets using Pandas.
+- Technologies: Python, SQL, scikit-learn, Pandas
